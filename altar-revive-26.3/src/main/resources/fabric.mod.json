@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "altarrevive",
+  "version": "${version}",
+  "name": "Altar Revive (Server-Side)",
+  "description": "Hardcore altar resurrection ritual mod for Fabric 26.3. Works purely server-side.",
+  "authors": [
+    "ServerAdmin"
+  ],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.server.altarrevive.AltarReviveMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
